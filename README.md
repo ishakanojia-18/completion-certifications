@@ -11,7 +11,7 @@ Completed foundational learning in Artificial Intelligence through Microsoft Lea
 View Microsoft completion certification in uploaded files
 <br>
 
-3. OpenAI
+2. OpenAI
 <br>
 OpenAI Academy – AI Fluency
 <br>
