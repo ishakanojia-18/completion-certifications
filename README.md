@@ -17,7 +17,7 @@ View Open AI Credential: https://oaiacademy.credential.net/394d6b88-c86c-4194-b1
 View Open AI Badge in uploaded files
 <br>
 
-   3.Anthropic
+3. Anthropic
 AI Fluency: Framework & Foundations
 View Badge in uploaded files.
 <br>
