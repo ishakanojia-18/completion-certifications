@@ -3,7 +3,6 @@
 A collection of certifications, learning achievements, and credentials earned from leading technology organisations.
 
 1. Microsoft
-<br>
 Microsoft Learn – Introduction to AI
 <br>
 Completed foundational learning in Artificial Intelligence through Microsoft Learn.
@@ -12,7 +11,6 @@ View Microsoft completion certification in uploaded files
 <br>
 
 2. OpenAI
-<br>
 OpenAI Academy – AI Fluency
 <br>
 Completed an AI learning pathway through OpenAI Academy.
@@ -23,14 +21,12 @@ View Open AI Badge in uploaded files
 <br>
 
 3.Anthropic
-<br>
 AI Fluency: Framework & Foundations
 <br>
 View Badge in uploaded files.
 <br>
 
 4. Anthropic
-<br>
 AI Fluency – Claude
 <br>
 View AI Fluency Badge in uploaded files
