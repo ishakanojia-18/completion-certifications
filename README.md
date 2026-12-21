@@ -2,6 +2,7 @@
 <br>
 A collection of certifications, learning achievements, and credentials earned from leading technology organisations.
 <br>
+<br>
 
 1. Microsoft
 Microsoft Learn – Introduction to AI
