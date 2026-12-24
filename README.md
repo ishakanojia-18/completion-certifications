@@ -27,7 +27,7 @@ AI Fluency – Claude
 View AI Fluency Badge in uploaded files.
 <br>
 
-4. Google
+5. Google
 Google Cloud – Introduction to Generative AI
 View Google skills Badge in uploaded files
 
