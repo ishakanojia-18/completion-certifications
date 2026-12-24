@@ -29,7 +29,7 @@ View AI Fluency Badge in uploaded files.
 
 5. Google
 Google Cloud – Introduction to Generative AI
-View Google skills Badge in uploaded files
+View Google skills Badge in uploaded files.
 
 ---
 
